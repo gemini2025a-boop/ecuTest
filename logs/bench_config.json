@@ -1,0 +1,107 @@
+{
+  "torqueChannelCount": 2,
+  "thrustChannelCount": 2,
+  "torqueChannelNames": [
+    "扭矩 CH1 (主轴左)",
+    "扭矩 CH2 (主轴右)",
+    "扭矩 CH3 (备用)",
+    "扭矩 CH4 (备用)"
+  ],
+  "thrustChannelNames": [
+    "推力 CH1 (拉压左)",
+    "推力 CH2 (拉压右)",
+    "推力 CH3 (备用)",
+    "推力 CH4 (备用)"
+  ],
+  "tempPoints": [
+    {
+      "id": 1,
+      "name": "缸温 1",
+      "location": "1号缸头测点",
+      "protectionEnabled": true
+    },
+    {
+      "id": 2,
+      "name": "缸温 2",
+      "location": "2号缸头测点",
+      "protectionEnabled": true
+    },
+    {
+      "id": 3,
+      "name": "缸温 3",
+      "location": "3号缸头测点",
+      "protectionEnabled": true
+    },
+    {
+      "id": 4,
+      "name": "缸温 4",
+      "location": "4号缸头测点",
+      "protectionEnabled": true
+    }
+  ],
+  "gearTable": [
+    {
+      "gear": 1,
+      "label": "1档 (怠速/降温)",
+      "throttlePct": 12
+    },
+    {
+      "gear": 2,
+      "label": "2档",
+      "throttlePct": 22
+    },
+    {
+      "gear": 3,
+      "label": "3档",
+      "throttlePct": 32
+    },
+    {
+      "gear": 4,
+      "label": "4档",
+      "throttlePct": 42
+    },
+    {
+      "gear": 5,
+      "label": "5档 (巡航低)",
+      "throttlePct": 52
+    },
+    {
+      "gear": 6,
+      "label": "6档 (巡航中)",
+      "throttlePct": 62
+    },
+    {
+      "gear": 7,
+      "label": "7档 (高负荷)",
+      "throttlePct": 72
+    },
+    {
+      "gear": 8,
+      "label": "8档",
+      "throttlePct": 82
+    },
+    {
+      "gear": 9,
+      "label": "9档",
+      "throttlePct": 91
+    },
+    {
+      "gear": 10,
+      "label": "10档 (满油门)",
+      "throttlePct": 100
+    }
+  ],
+  "defaultCoolingGear": 1,
+  "sampleRateHz": 5,
+  "logDirectory": "./logs",
+  "overTempThresholdC": 160,
+  "overTempHoldSec": 2,
+  "recoveryTempThresholdC": 120,
+  "recoveryHoldSec": 5,
+  "criticalTempThresholdC": 170,
+  "rs485Port": "COM4",
+  "rs485Baud": 115200,
+  "ecuPort": "COM3",
+  "ecuBaud": 115200,
+  "ecuProtocol": "FQ41"
+}

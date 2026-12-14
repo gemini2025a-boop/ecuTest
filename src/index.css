@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #090c11;
+    color: #e2e8f0;
+    color-scheme: dark;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Custom precision dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0d1118;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #243044;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334561;
+  }
+}
+
+/* Precision range slider styling */
+input[type="range"].bench-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].bench-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #1e293b;
+  border-radius: 2px;
+}
+
+input[type="range"].bench-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 2px;
+  background: #06b6d4;
+  border: 1px solid #0e7490;
+  margin-top: -5px;
+}
+
+input[type="range"].bench-slider:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid #22d3ee;
+  outline-offset: 2px;
+}
